@@ -8,6 +8,7 @@ class scroe_parantheses{
         
     }
 
+    // use this for interviews it's simple 
     public int scoreOfParentheses(String s) {
 
         Stack<Integer> stack = new Stack();
@@ -24,4 +25,6 @@ class scroe_parantheses{
         }
         return stack.pop();
     }
+
+    // optimized space using the shit operator
 }
