@@ -2,7 +2,7 @@ package questions.stack.paranthesis_scring;
 
 import java.util.Stack;
 
-public class Longest Valid Parentheses {
+public class Longest_Valid_Parentheses {
 
     public static void main(String[] args) {
         
