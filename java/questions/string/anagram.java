@@ -14,6 +14,21 @@ public class anagram {
 
 	}
 
+	public boolean isAnagram(String s, String t) {
+
+        char[] first = s.toCharArray();
+        char[] second = t.toCharArray();
+
+        Arrays.sort(first);
+        Arrays.sort(second);
+
+        if(Arrays.equals(first, second)){
+            return true;
+        }
+
+        return false;
+    }
+
 	static boolean anagram2(String s1, String s2) {
 		
 		HashMap<Character, Integer> map = new HashMap<>();
