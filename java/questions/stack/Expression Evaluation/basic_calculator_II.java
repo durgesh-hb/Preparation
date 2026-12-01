@@ -3,7 +3,7 @@ package questions.stack.Expression Evaluation;
 import java.util.Stack;
 
 
-public class basic_calculater_II {
+public class basic_calculator_II {
 
     public static void main(String[] args) {
         
