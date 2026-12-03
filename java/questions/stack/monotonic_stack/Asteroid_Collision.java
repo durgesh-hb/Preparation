@@ -51,17 +51,18 @@ public class Asteroid_Collision {
 
         Stack<Integer> stack = new Stack<>();
 
+        // Destroy all smaller right-moving asteroids
         for(int a : asteroids){
             while(!stack.isEmpty() && a < 0 && stack.peek() > 0 && stack.peek() < -a){
                 stack.pop();
             }
-
+        // Check if a collision happens with an equal or larger asteroid
             if(!stack.isEmpty() && a < 0 && stack.peek() > 0){
                 if(stack.peek() == -a){
-                    stack.pop();
+                    stack.pop();   
                 }
             }else{
-                stack.push(a);
+                stack.push(a); 
             }
         }
         int[] ans = new int[stack.size()];
