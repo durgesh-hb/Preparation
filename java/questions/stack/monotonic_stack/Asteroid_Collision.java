@@ -59,10 +59,10 @@ public class Asteroid_Collision {
         // Check if a collision happens with an equal or larger asteroid
             if(!stack.isEmpty() && a < 0 && stack.peek() > 0){
                 if(stack.peek() == -a){
-                    stack.pop();   
+                    stack.pop();    // Equal size: both explode
                 }
             }else{
-                stack.push(a); 
+                stack.push(a); // No collision: 'a' survives
             }
         }
         int[] ans = new int[stack.size()];
