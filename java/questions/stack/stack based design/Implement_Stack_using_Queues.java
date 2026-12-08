@@ -1,9 +1,6 @@
-package questions.stack.stack
 
 import java.util.LinkedList;
 import java.util.Queue;
-
-based design;
 
 public class Implement_Stack_using_Queues {
     
