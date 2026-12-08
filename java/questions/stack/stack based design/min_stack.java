@@ -1,5 +1,3 @@
-package questions.stack.stack
-
 import java.util.Stack;
 
 public class min_stack {
