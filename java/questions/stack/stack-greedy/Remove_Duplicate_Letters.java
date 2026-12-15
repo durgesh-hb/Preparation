@@ -1,4 +1,3 @@
-package questions.stack.stack-greedy;
 
 public class Remove_Duplicate_Letters {
 
