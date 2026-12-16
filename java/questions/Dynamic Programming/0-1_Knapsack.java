@@ -42,5 +42,32 @@ public class 0-1_Knapsack {
         return dp[n][w] = Math.max(take, skip);
         
     }
+
+    public static int KnapsackWithtabulation(int[] weight, int[] val, int w, int n, int[][] dp){
+        //Bottom-Up Tabulation
+       
+        // i -> each items
+        for (int i = 1; i <= n; i++) {
+            // j -> bag capacity
+            for (int j = 1; j <= w; j++) {
+
+                // If current item fits
+                if (weight[i - 1] <= j) {
+
+                    int take = val[i - 1] + dp[i - 1][j - weight[i - 1]];
+                    
+                    // copy the same column previous row 
+                    int skip = dp[i - 1][j];
+
+                    dp[i][j] = Math.max(take, skip);
+
+                } else {
+                    dp[i][j] = dp[i - 1][j];
+                }
+            }
+        
+        }
+        return dp[n][w];
+  }
     
 }
