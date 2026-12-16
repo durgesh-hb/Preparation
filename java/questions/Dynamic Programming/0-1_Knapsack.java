@@ -21,5 +21,26 @@ public class 0-1_Knapsack {
 		return Math.max(take, skip);
 		
 	}
+
+    public static int KnapsackWithmemoization(int[] weight, int[] val, int w, int n, int[][] dp){
+        //Top-Down DP
+        if(w == 0 || n == 0){
+            return 0;
+        }
+        // if already calculated then reuse it
+        if(dp[n][w] != -1){
+            return dp[n][w];
+        }
+        
+        if(weight[n-1] > w){
+            return dp[n][w] = KnapsackWithmemoization(weight, val ,w, n-1, dp);
+        }
+        
+        int take = val[n-1] + KnapsackWithmemoization(weight, val, w - weight[n-1], n-1, dp);
+        int skip = KnapsackWithmemoization(weight, val, w, n-1, dp);
+        
+        return dp[n][w] = Math.max(take, skip);
+        
+    }
     
 }
