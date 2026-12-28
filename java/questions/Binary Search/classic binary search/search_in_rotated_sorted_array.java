@@ -1,4 +1,3 @@
-package questions.Binary Search.classic binary search;
 
 public class search_in_rotated_sorted_array {
 
