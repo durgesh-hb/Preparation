@@ -1,4 +1,3 @@
-package questions.Binary Search.classic binary search;
 
 public class search_insertion_position {
 
