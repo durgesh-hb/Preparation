@@ -1,5 +1,3 @@
-package questions.Binary Search.classic binary search;
-
 public class sqrt {
     
     public static void main(String[] args) {
