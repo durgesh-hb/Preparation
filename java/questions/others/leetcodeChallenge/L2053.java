@@ -1,5 +1,7 @@
 package questions.others.leetcodeChallenge;
 
+import java.util.HashMap;
+
 public class L2053 {
 
     public String kthDistinct(String[] arr, int k) {
