@@ -1,5 +1,3 @@
-package questions.Binary Search.Lower & Upper Bound;
-
 public class Find_First_and_Last_Position {
 
     public static void main(String[] args) {
